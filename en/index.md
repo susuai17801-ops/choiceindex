@@ -28,6 +28,7 @@ We write comparison guides for things people in Taiwan buy all the time. Before 
 - [Washing a Bedridden Elder's Hair in Bed (洗頭槽) — inflatable or rigid basin, and the steps from a hospital home-care guide](https://choiceindex.tw/en/taiwan-bed-hair-washing-basin/) — available
 - [Insulated Bottles in Taiwan (保溫瓶) — how to read heat retention, 304 stainless steel labels, and choose a size](https://choiceindex.tw/en/taiwan-insulated-bottle/) — available
 - [Nail Clippers for Elderly People in Taiwan (指甲剪) — straight or curved blade, thick toenails, no-scatter designs, and how to cut an elderly person's toenails](https://choiceindex.tw/en/taiwan-nail-clipper-for-elderly/) — available
+- [Kinmen Yi Tiao Gen as a Gift from Taiwan (一條根) — roll-on or patch, how to read the label, and carrying liquids on the plane](https://choiceindex.tw/en/taiwan-kinmen-yi-tiao-gen/) — available
 - [Disposable Hand Warmers — stick-on, hand-held, foot warmers, and how to avoid low-temperature burns](https://choiceindex.tw/en/hand-warmer-pads/) — available
 - [Extension Cords for Taiwan — more sockets does not mean more power, and what the rating, overload protection and switches mean](https://choiceindex.tw/en/extension-cord/) — available
 - [Trash Bags — size, solid roll or pull-out, cost per bag, and the special bags some cities require](https://choiceindex.tw/en/garbage-bags/) — available
