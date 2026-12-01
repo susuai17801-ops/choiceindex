@@ -33,6 +33,7 @@ We write comparison guides for things people in Taiwan buy all the time. Before 
 - [Vacuum Compression Bags in Taiwan (壓縮袋) — roll-up vs. pump type, and folding clothes so the bag fits your suitcase](https://choiceindex.tw/en/taiwan-vacuum-compression-bag/) — available
 - [Universal Travel Adapters in Taiwan (萬國轉接頭) — no voltage conversion: plug type, socket rating and USB wattage](https://choiceindex.tw/en/taiwan-travel-adapter-charger/) — available
 - [Travel Bottles for Flying from Taiwan (分裝瓶) — the 100 ml rule counts the bottle size: vacuum pump vs. silicone squeeze bottles](https://choiceindex.tw/en/taiwan-travel-bottles/) — available
+- [Electric Shavers for Flying from Taiwan (電動刮鬍刀) — carry-on lithium battery rules, USB-C charging and voltage](https://choiceindex.tw/en/taiwan-travel-electric-shaver/) — available
 - [Disposable Hand Warmers — stick-on, hand-held, foot warmers, and how to avoid low-temperature burns](https://choiceindex.tw/en/hand-warmer-pads/) — available
 - [Extension Cords for Taiwan — more sockets does not mean more power, and what the rating, overload protection and switches mean](https://choiceindex.tw/en/extension-cord/) — available
 - [Trash Bags — size, solid roll or pull-out, cost per bag, and the special bags some cities require](https://choiceindex.tw/en/garbage-bags/) — available
