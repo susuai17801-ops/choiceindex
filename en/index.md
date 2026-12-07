@@ -39,6 +39,7 @@ We write comparison guides for things people in Taiwan buy all the time. Before 
 - [Travel Shoe Bags in Taiwan (旅行鞋袋) — capacity, water repellency, dividers and a luggage-handle strap, plus a light pick for high heels](https://choiceindex.tw/en/taiwan-travel-shoe-bag/) — available
 - [Shirt Travel Organizers in Taiwan (襯衫收納袋) — size, capacity and tie pockets for a business trip, plus a Taiwan-made pick](https://choiceindex.tw/en/taiwan-shirt-travel-organizer/) — available
 - [Shoe Dryers in Taiwan (烘鞋機) — how to read 110V 60Hz voltage labels, and whether a 220V shoe dryer from home can be used](https://choiceindex.tw/en/taiwan-shoe-dryer-110v/) — available
+- [Folding Clothes Dryers in Taiwan (烘衣機) — mini portable vs wardrobe type, converting 110V wattage to amps against the 15 A socket limit](https://choiceindex.tw/en/taiwan-clothes-dryer-110v/) — available
 - [Transfer Belts for Older Adults in Taiwan (移位腰帶) — what the official assistive-device form says, size, handles and leg strap](https://choiceindex.tw/en/transfer-belt-taiwan/) — available
 - [Disposable Hand Warmers — stick-on, hand-held, foot warmers, and how to avoid low-temperature burns](https://choiceindex.tw/en/hand-warmer-pads/) — available
 - [Extension Cords for Taiwan — more sockets does not mean more power, and what the rating, overload protection and switches mean](https://choiceindex.tw/en/extension-cord/) — available
