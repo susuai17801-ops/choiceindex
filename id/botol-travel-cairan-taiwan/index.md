@@ -25,6 +25,8 @@ Ini aturan keamanan penerbangan (Otoritas Penerbangan Sipil dan bandara), bukan 
 
 Ini dirangkum dari keterangan penjual dua produk rekomendasi; kami tidak menguji apakah botol bocor. Keduanya bisa dipakai bersama: produk wajah harian di botol vakum, produk mandi di botol silikon.
 
+Ingin membawa lebih banyak jenis cairan sekaligus (sampo, sabun mandi, losion, toner)? Ada juga botol travel 4 in 1: satu wadah luar berisi 4 botol kecil. Panduan terpisah membahas cara memilihnya. [Botol travel 4 in 1: cara memilih →](https://choiceindex.tw/id/botol-travel-4in1-taiwan/)
+
 ## Lima Hal yang Perlu Dicek Saat Memilih Botol Travel
 
 | Yang dicek | Apa yang dilihat | Masalah yang sering terjadi |

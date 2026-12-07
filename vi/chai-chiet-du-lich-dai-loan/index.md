@@ -25,6 +25,8 @@ Muốn mang nước hoa hồng, sữa dưỡng hay dầu gội lên máy bay khi
 
 Phần này dựa trên mô tả của người bán hai sản phẩm giới thiệu; chúng tôi không thử xem chai có rò rỉ hay không. Có thể dùng cả hai: đồ dưỡng da mặt hằng ngày để chai hút chân không, đồ tắm gội để chai silicon.
 
+Muốn mang nhiều loại chất lỏng cùng lúc (dầu gội, sữa tắm, sữa dưỡng, nước hoa hồng)? Cũng có bộ chai chiết 4 trong 1: một vỏ ngoài chứa 4 chai nhỏ. Một bài riêng tóm tắt cách chọn. [Bộ chai chiết 4 trong 1: cách chọn →](https://choiceindex.tw/vi/chai-chiet-4-trong-1-dai-loan/)
+
 ## Năm điều cần xem khi chọn chai chiết
 
 | Cần xem | Xem thế nào | Vấn đề thường gặp |

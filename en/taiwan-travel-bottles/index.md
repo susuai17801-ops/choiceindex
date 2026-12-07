@@ -25,6 +25,8 @@ These are aviation security rules (from the CAA and the airport), not customs ru
 
 This is based on the sellers' information for the two recommended products; we did not test whether they leak. You can use both: daily face products in vacuum bottles, shower products in silicone bottles.
 
+Want to carry several liquids at once (shampoo, body wash, lotion, toner)? There are also 4-in-1 travel bottle sets: one outer shell holding 4 small bottles. A separate guide covers how to choose one. [4-in-1 travel bottle set: how to choose →](https://choiceindex.tw/en/taiwan-4-in-1-travel-bottle-set/)
+
 ## Five Things to Check When Choosing Travel Bottles
 
 | What to check | How to check it | Common problem |
