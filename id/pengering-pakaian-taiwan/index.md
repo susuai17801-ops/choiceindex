@@ -83,7 +83,7 @@ Kami tidak memberi saran keselamatan listrik. BSMI dalam “Keselamatan Pengguna
 Stopkontak rumah di Taiwan biasanya 110 volt. Adaptor hanya mengubah bentuk colokan, bukan tegangan; alat yang hanya bertulis 220V–240V tidak kami sarankan dicolok langsung. Untuk alat bertegangan ganda 110/220V, pakai sesuai cara pengaturan di buku petunjuk, dan kalau tidak ada, jangan dipakai dulu. Lihat juga panduan pengering rambut kami.
 
 **Apakah pengering pakaian lipat wajib punya tanda inspeksi BSMI?**
-Daftar produk listrik wajib inspeksi BSMI yang direvisi April 2024 punya butir 51 “pengering tekstil elektrik berpemanas” dan butir 16 “pengering pakaian” yang tampak terkait, tetapi kami tidak menemukan penjelasan resmi tentang ketiga produk ini masuk butir yang mana dan apakah wajib bertanda inspeksi, jadi kami tidak menyimpulkan; untuk memastikan, hubungi BSMI. Dari tiga produk, hanya produk 1 yang menulis nomor, dan tidak kami verifikasi.
+Daftar produk listrik wajib inspeksi BSMI yang direvisi April 2024 punya butir 51 “pengering tekstil elektrik berpemanas” dan butir 16 “pengering pakaian” yang tampak terkait, tetapi kami tidak menemukan penjelasan resmi tentang ketiga produk ini masuk butir yang mana dan apakah wajib bertanda inspeksi, jadi kami tidak menyimpulkan; kalau halaman produk tidak mencantumkan nomor, tanya penjual sebelum memesan. Dari tiga produk, hanya produk 1 yang menulis nomor, dan tidak kami verifikasi.
 
 **Berapa lama mengeringkan satu batch dan berapa listriknya?**
 Tidak kami uji, dan halaman penjual ketiga produk tidak menulis waktu pengeringan atau konsumsi listrik yang bisa dipercaya, jadi kami tidak memberi angka.

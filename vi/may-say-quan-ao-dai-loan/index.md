@@ -83,7 +83,7 @@ Chúng tôi không đưa ra lời khuyên về an toàn điện. BSMI trong “A
 Ổ cắm trong nhà ở Đài Loan thường là 110 volt. Đầu chuyển chỉ đổi hình dạng phích cắm, không đổi điện áp; thiết bị chỉ ghi 220V–240V chúng tôi không khuyên cắm thẳng. Với loại hai điện áp 110/220V, dùng theo cách chỉnh trong hướng dẫn, nếu không có thì đừng dùng. Xem thêm hướng dẫn về máy sấy tóc của chúng tôi.
 
 **Máy sấy quần áo gấp gọn có bắt buộc dấu kiểm nghiệm BSMI không?**
-Danh mục sản phẩm điện phải kiểm nghiệm của BSMI sửa đổi tháng 4 năm 2024 có mục 51 “máy sấy chăn quần áo bằng nhiệt điện” và mục 16 “máy sấy quần áo” có vẻ liên quan, nhưng ba sản phẩm này thuộc mục nào và có bắt buộc dấu kiểm nghiệm không, chúng tôi chưa tìm thấy giải thích chính thức nên không kết luận; muốn chắc hãy liên hệ BSMI. Trong ba sản phẩm chỉ sản phẩm 1 ghi số, và chúng tôi chưa kiểm tra.
+Danh mục sản phẩm điện phải kiểm nghiệm của BSMI sửa đổi tháng 4 năm 2024 có mục 51 “máy sấy chăn quần áo bằng nhiệt điện” và mục 16 “máy sấy quần áo” có vẻ liên quan, nhưng ba sản phẩm này thuộc mục nào và có bắt buộc dấu kiểm nghiệm không, chúng tôi chưa tìm thấy giải thích chính thức nên không kết luận; nếu trang sản phẩm không ghi số, hãy hỏi người bán trước khi đặt hàng. Trong ba sản phẩm chỉ sản phẩm 1 ghi số, và chúng tôi chưa kiểm tra.
 
 **Sấy một mẻ mất bao lâu và tốn bao nhiêu điện?**
 Chúng tôi chưa kiểm tra, và trang người bán của ba sản phẩm cũng không ghi thời gian sấy hay điện năng đáng tin cậy, nên không đưa ra con số.

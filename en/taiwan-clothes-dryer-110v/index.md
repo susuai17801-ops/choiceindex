@@ -83,7 +83,7 @@ We do not give electrical safety advice. The BSMI's Electrical Safety guidance s
 Ordinary home sockets in Taiwan are mostly 110 volts. A plug adapter only changes the shape of the plug, not the voltage; we do not recommend plugging in an appliance marked only 220V–240V directly. For a dual-voltage 110/220V model, follow the manual's switching instructions, and if there are none, do not use it yet. See also our hair dryer guide.
 
 **Does a folding clothes dryer need a BSMI inspection mark?**
-The BSMI's electrical-products list, amended April 2024, has item 51 'electrically heated textile dryer' and item 16 'clothes dryer', which look related, but we found no official ruling on which item these three fall under or whether a mark is required, so we draw no conclusion; contact the BSMI to confirm. Of the three, only listing 1 states a number, and we did not verify it.
+The BSMI's electrical-products list, amended April 2024, has item 51 'electrically heated textile dryer' and item 16 'clothes dryer', which look related, but we found no official ruling on which item these three fall under or whether a mark is required, so we draw no conclusion; if the product page lists no number, ask the seller before ordering. Of the three, only listing 1 states a number, and we did not verify it.
 
 **How long does a load take, and how much power does it use?**
 We did not test, and none of the three sellers' pages give a credible drying time or power figure, so we give no numbers.
