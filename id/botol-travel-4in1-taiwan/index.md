@@ -1,6 +1,6 @@
 # Botol Travel 4 in 1 di Taiwan: 4 Botol @40 ml, Total 160 ml, Boleh Masuk Kabin Pesawat? (分裝瓶)
 
-Terakhir diperbarui: 5 Desember 2026
+Terakhir diperbarui: 8 Desember 2026
 選品索引 ChoiceIndex — https://choiceindex.tw/id/
 
 Botol travel 4 in 1 adalah satu casing berisi 4 botol kecil, cukup untuk membawa pembersih wajah, sabun mandi, losion, dan toner sekaligus. Banyak orang menghitung: 4 botol × 40 ml = 160 ml, jadi tidak boleh dibawa? Aturannya menghitung "setiap wadah" maksimal 100 ml, bukan jumlah keempat botol. Halaman ini menjelaskan aturan itu dulu, lalu lima hal yang perlu dicek saat memilih botol 4 in 1, dan terakhir merekomendasikan satu produk. Untuk membandingkan botol vakum dan botol silikon, lihat halaman lain: Botol travel untuk cairan di Taiwan.
@@ -33,8 +33,6 @@ Ini aturan keamanan penerbangan (Otoritas Penerbangan Sipil dan bandara), bukan 
 | Perhatikan | Skala sampai 30 ml; pemakaian banyak cepat habis | Dorong sumbat vakum sampai dasar sebelum mengisi | Model pencet, mulut botol lebih lebar |
 
 Ini dirangkum dari keterangan penjual produk yang direkomendasikan di kedua halaman; kami tidak mengujinya. Untuk sampo atau sabun mandi dalam jumlah besar, bisa dipadukan dengan botol silikon dari halaman lain.
-
-> Halaman ini hanya panduan untuk pembeli, bukan ulasan berbayar untuk produk tertentu. Tautan di bawah adalah tautan afiliasi Shopee. Kalau Anda membeli lewat tautan ini, kami bisa menerima komisi kecil. Harga yang Anda bayar tidak berubah.
 
 ### Botol travel 4 in 1 @40 ml (Kolko 克魯克家居) (Shopee)
 
@@ -82,9 +80,10 @@ Penjual menulis cairan encer sampai agak kental seperti toner, losion, sabun man
 **Bedanya dengan botol vakum dan silikon di halaman lain?**
 Mau satu set untuk 4 jenis dengan pemakaian sedikit: 4 in 1. Toner dan losion dengan takaran terkontrol: botol vakum. Sampo dan sabun mandi yang dipakai banyak: botol silikon. Ketiganya bisa dipadukan.
 
-## Yang Kami Temukan dan Tidak Temukan
+## Keterangan dan Pernyataan
 
-Yang kami temukan: teks asli Pemeriksaan Keamanan Keberangkatan Bandara Taoyuan (tanggal halaman 15 Juni 2026) dan Tanya Jawab Otoritas Penerbangan Sipil (dibaca 1 Desember 2026, tidak dibaca ulang 5 Desember), serta keterangan penjual di halaman produk dan halaman toko (5 Desember 2026). Yang tidak kami temukan: cara pemeriksaan casing penyimpanan, teks aturan cairan bandara Indonesia, Vietnam, dan negara lain, negara pembuatan, masa garansi, minimum pesanan, dan apakah botol benar-benar tidak bocor. Kata "ramah kabin" di judul penjual tidak kami kutip; yang berlaku adalah aturan resmi. Situs ini hanya membahas cara memilih, bukan saran perjalanan atau hukum.
+- **Sifat halaman dan tautan afiliasi** — Halaman ini hanya panduan untuk pembeli, bukan ulasan berbayar untuk produk tertentu. Tautan di bawah adalah tautan afiliasi Shopee. Kalau Anda membeli lewat tautan ini, kami bisa menerima komisi kecil. Harga yang Anda bayar tidak berubah.
+- **Yang Kami Temukan dan Tidak Temukan** — Yang kami temukan: teks asli Pemeriksaan Keamanan Keberangkatan Bandara Taoyuan (tanggal halaman 15 Juni 2026) dan Tanya Jawab Otoritas Penerbangan Sipil (dibaca 1 Desember 2026, tidak dibaca ulang 5 Desember), serta keterangan penjual di halaman produk dan halaman toko (5 Desember 2026). Yang tidak kami temukan: cara pemeriksaan casing penyimpanan, teks aturan cairan bandara Indonesia, Vietnam, dan negara lain, negara pembuatan, masa garansi, minimum pesanan, dan apakah botol benar-benar tidak bocor. Kata "ramah kabin" di judul penjual tidak kami kutip; yang berlaku adalah aturan resmi. Situs ini hanya membahas cara memilih, bukan saran perjalanan atau hukum.
 
 ---
 選品索引 ChoiceIndex — membantu Anda membandingkan sebelum membeli. Bukan iklan berbayar.

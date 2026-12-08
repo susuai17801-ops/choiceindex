@@ -1,6 +1,6 @@
 # 4-in-1 Travel Bottle Set for Flying from Taiwan: Four 40 ml Bottles, 160 ml in Total — Can You Carry Them On?
 
-Last updated: December 5, 2026
+Last updated: December 8, 2026
 選品索引 ChoiceIndex — https://choiceindex.tw/en/
 
 A 4-in-1 travel bottle set is one case holding four small bottles, enough for face wash, body wash, lotion and toner in one go. Many people add it up: 4 bottles × 40 ml = 160 ml, so is it over the 100 ml limit? The rule counts each container at 100 ml or less, not the four together. This page explains that rule first, then five things to check when choosing a 4-in-1 set, and ends with one recommendation. To compare vacuum pump bottles and silicone squeeze bottles, see the other page: Travel Bottles for Flying from Taiwan.
@@ -33,8 +33,6 @@ These are aviation security rules (from the CAA and the airport), not customs ru
 | Watch out for | Scale only goes to 30 ml; heavy use runs out fast | Push the vacuum plug to the bottom before filling | Squeeze type, wider opening |
 
 This is based on the sellers' information for the recommended products on the two pages; we did not test them. For larger amounts of shampoo or body wash, you can add the silicone bottle from the other page.
-
-> This page is a buying guide, not a paid review of any product. Links on this page are Shopee affiliate links. If you buy through them, we may earn a small commission at no extra cost to you.
 
 ### 4-in-1 travel bottle set, 40 ml × 4 (Kolko 克魯克家居) (Shopee)
 
@@ -82,9 +80,10 @@ The seller lists thin to medium-thick liquids such as toner, lotion, body wash, 
 **How does it compare with the vacuum and silicone bottles on the other page?**
 Choose the 4-in-1 for one set holding four products used in small amounts; a vacuum bottle for toner and lotion where you want to control the amount; a silicone bottle for shampoo and body wash used in larger amounts. You can combine all three.
 
-## What We Found and Did Not Find
+## Notes and Disclosures
 
-What we found: the original text of Taoyuan Airport's Departure Security Check (page dated June 15, 2026) and the CAA Q&A (read December 1, 2026, not re-read on December 5), plus the seller's information on the product page and store page (December 5, 2026). What we did not find: how the storage case is handled at screening, the original liquid rules at airports in Indonesia, Vietnam and other countries, country of origin, warranty length, minimum order amount, and whether the bottles actually do not leak. The "carry-on friendly" wording in the seller's title is not quoted here; the official rules apply. This site only covers how to choose, not travel or legal advice.
+- **Nature of this page and affiliate links** — This page is a buying guide, not a paid review of any product. Links on this page are Shopee affiliate links. If you buy through them, we may earn a small commission at no extra cost to you.
+- **What We Found and Did Not Find** — What we found: the original text of Taoyuan Airport's Departure Security Check (page dated June 15, 2026) and the CAA Q&A (read December 1, 2026, not re-read on December 5), plus the seller's information on the product page and store page (December 5, 2026). What we did not find: how the storage case is handled at screening, the original liquid rules at airports in Indonesia, Vietnam and other countries, country of origin, warranty length, minimum order amount, and whether the bottles actually do not leak. The "carry-on friendly" wording in the seller's title is not quoted here; the official rules apply. This site only covers how to choose, not travel or legal advice.
 
 ---
 選品索引 ChoiceIndex — we help you compare before you buy. We are not a paid endorsement.

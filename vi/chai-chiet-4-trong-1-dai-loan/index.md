@@ -1,6 +1,6 @@
 # Bộ chai chiết 4 trong 1 ở Đài Loan: 4 chai 40 ml, tổng 160 ml, có mang lên máy bay được không? (分裝瓶)
 
-Cập nhật lần cuối: ngày 5 tháng 12 năm 2026
+Cập nhật lần cuối: ngày 8 tháng 12 năm 2026
 選品索引 ChoiceIndex — https://choiceindex.tw/vi/
 
 Bộ chai chiết 4 trong 1 là một vỏ chứa 4 chai nhỏ, đủ mang cùng lúc sữa rửa mặt, sữa tắm, sữa dưỡng và nước hoa hồng. Nhiều người tính: 4 chai × 40 ml = 160 ml, vậy là vượt 100 ml, không mang được? Quy định tính theo "từng vật chứa" không quá 100 ml, không cộng dồn bốn chai. Trang này nói rõ quy định đó trước, rồi năm điều cần xem khi chọn bộ 4 trong 1, cuối cùng giới thiệu một sản phẩm. Muốn so sánh chai hút chân không và chai silicon, xem trang khác: Chai chiết mỹ phẩm đi máy bay ở Đài Loan.
@@ -33,8 +33,6 @@ Bộ chai chiết 4 trong 1 là một vỏ chứa 4 chai nhỏ, đủ mang cùng
 | Lưu ý | Vạch chia đến 30 ml; dùng nhiều thì mau hết | Đẩy nút chân không xuống đáy trước khi đổ | Loại bóp, miệng chai rộng hơn |
 
 Phần này dựa trên mô tả của người bán các sản phẩm gợi ý ở hai trang; chúng tôi không thử. Dầu gội, sữa tắm dùng nhiều có thể kết hợp thêm chai silicon ở trang khác.
-
-> Bài viết là hướng dẫn chọn mua, không phải bài quảng cáo có trả phí cho sản phẩm cụ thể. Liên kết mua hàng trong bài là liên kết tiếp thị liên kết của Shopee. Nếu bạn mua qua liên kết, chúng tôi có thể nhận một khoản hoa hồng nhỏ, giá bạn trả không tăng thêm.
 
 ### Bộ chai chiết 4 trong 1, 40 ml × 4 (Kolko 克魯克家居) (Shopee)
 
@@ -82,9 +80,10 @@ Người bán nêu chất lỏng loãng đến hơi đặc như nước hoa hồ
 **Khác chai hút chân không và silicon ở trang kia thế nào?**
 Muốn một bộ cho 4 loại dùng ít: 4 trong 1. Nước hoa hồng, sữa dưỡng cần kiểm soát lượng: chai hút chân không. Dầu gội, sữa tắm dùng nhiều: chai silicon. Có thể kết hợp cả ba.
 
-## Những gì chúng tôi tìm được và chưa tìm được
+## Ghi chú và tuyên bố
 
-Chúng tôi đã tìm được: nguyên văn An ninh xuất cảnh của Sân bay Đào Viên (ngày trang 15/6/2026) và Hỏi đáp của Cục Hàng không Dân dụng (đọc ngày 1/12/2026, không đọc lại ngày 5/12), cùng thông tin người bán ở trang sản phẩm và trang cửa hàng (5/12/2026). Chưa tìm được: cách xử lý vỏ đựng khi kiểm tra, nguyên văn quy định chất lỏng của sân bay Việt Nam, Indonesia và nước khác, xuất xứ, thời hạn bảo hành, mức đơn hàng tối thiểu và việc chai có thật sự không rò hay không. Cụm "thân thiện khi lên máy bay" trong tiêu đề người bán chúng tôi không trích dẫn; điều có hiệu lực là quy định chính thức. Trang này chỉ nói về cách chọn mua, không phải tư vấn du lịch hay pháp lý.
+- **Tính chất trang và liên kết tiếp thị** — Bài viết là hướng dẫn chọn mua, không phải bài quảng cáo có trả phí cho sản phẩm cụ thể. Liên kết mua hàng trong bài là liên kết tiếp thị liên kết của Shopee. Nếu bạn mua qua liên kết, chúng tôi có thể nhận một khoản hoa hồng nhỏ, giá bạn trả không tăng thêm.
+- **Những gì chúng tôi tìm được và chưa tìm được** — Chúng tôi đã tìm được: nguyên văn An ninh xuất cảnh của Sân bay Đào Viên (ngày trang 15/6/2026) và Hỏi đáp của Cục Hàng không Dân dụng (đọc ngày 1/12/2026, không đọc lại ngày 5/12), cùng thông tin người bán ở trang sản phẩm và trang cửa hàng (5/12/2026). Chưa tìm được: cách xử lý vỏ đựng khi kiểm tra, nguyên văn quy định chất lỏng của sân bay Việt Nam, Indonesia và nước khác, xuất xứ, thời hạn bảo hành, mức đơn hàng tối thiểu và việc chai có thật sự không rò hay không. Cụm "thân thiện khi lên máy bay" trong tiêu đề người bán chúng tôi không trích dẫn; điều có hiệu lực là quy định chính thức. Trang này chỉ nói về cách chọn mua, không phải tư vấn du lịch hay pháp lý.
 
 ---
 選品索引 ChoiceIndex — giúp bạn so sánh trước khi mua. Không phải quảng cáo trả tiền.
