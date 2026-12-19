@@ -1,6 +1,6 @@
 # Túi Sưởi Nước Nóng (熱水袋) Ở Đài Loan: Chọn Loại Cao Su, Đổ Bao Nhiêu, Tránh Bỏng Nhiệt Độ Thấp
 
-Cập nhật lần cuối: ngày 18 tháng 12 năm 2026
+Cập nhật lần cuối: ngày 19 tháng 12 năm 2026
 選品索引 ChoiceIndex — https://choiceindex.tw/vi/
 
 Túi sưởi nước nóng rất rẻ. Điều cần để ý không phải là hãng nào mà là cách dùng để khỏi bị bỏng. Chúng tôi không thử nghiệm; nội dung tổng hợp từ khuyến cáo của Cục Sức khỏe Cộng đồng Đài Loan và thông tin người bán trên Shopee.
@@ -26,11 +26,12 @@ Túi sưởi nước nóng rất rẻ. Điều cần để ý không phải là 
 - Dung tích và kích thước: ghi 2 lít, dài khoảng 35 cm, rộng khoảng 20 cm. Nghĩ trước là để trong chăn hay ôm trong lòng.
 - Cách đổ nước: người bán ghi "đổ nước nóng dưới 70°C, khoảng tám phần đầy". Đây là lời người bán, không phải khuyến cáo chính thức; chúng tôi không tìm thấy khuyến cáo nhiệt độ nước từ cơ quan chính thức.
 - Vỏ vải: trang sản phẩm này không thấy nói về vỏ; không có thì tự bọc khăn.
+- Đơn tối thiểu và bảo hành: xem trang chủ gian hàng và phần mô tả; hai mục này thường ghi ở đó, không phải lúc nào cũng ở mục thông số.
 - Đổi trả: người bán ghi đồ vệ sinh cá nhân đã mở thì không đổi trả; theo trang của shop.
 
 ### 綠士REX túi sưởi nước nóng cao su 2 lít (Shopee)
 
-Thông tin trang sản phẩm Shopee (ngày 18 tháng 12 năm 2026, giá và khuyến mãi có thể thay đổi): shop 「小桃子生活好康館」, tham gia 10 năm, gửi từ Vạn Hoa, Đài Bắc; điểm 4,9 (363 đánh giá), đã bán 1.000+ (chúng tôi chỉ trích dẫn). Người bán ghi: cao su tự nhiên, dung tích 2 lít, dài khoảng 35 cm, rộng khoảng 20 cm; hướng dẫn "đổ nước nóng dưới 70°C, khoảng tám phần đầy". Cuối phần mô tả có thông tin giấy phép khẩu trang y tế không liên quan đến sản phẩm này; chúng tôi không trích dẫn và không coi đó là giấy phép của túi sưởi này. Chúng tôi không thử nghiệm.
+Thông tin trang sản phẩm Shopee (ngày 18 tháng 12 năm 2026, giá và khuyến mãi có thể thay đổi): shop 「小桃子生活好康館」, tham gia 10 năm, gửi từ Vạn Hoa, Đài Bắc; điểm 4,9 (363 đánh giá), đã bán 1.000+ (chúng tôi chỉ trích dẫn). Người bán ghi: cao su tự nhiên, dung tích 2 lít, dài khoảng 35 cm, rộng khoảng 20 cm; hướng dẫn "đổ nước nóng dưới 70°C, khoảng tám phần đầy". Giấy phép khẩu trang y tế dán ở cuối phần mô tả không liên quan đến sản phẩm này và chúng tôi không trích dẫn. Mức đặt hàng tối thiểu và bảo hành không được ghi ở trang sản phẩm lẫn trang chủ gian hàng (kiểm tra ngày 19/12/2026). Chúng tôi không thử nghiệm.
 
 [Xem túi sưởi / mua trên Shopee →](https://s.shopee.tw/40ixyRIR99)
 
@@ -56,7 +57,7 @@ Muốn loại dùng một lần, xem [hướng dẫn chọn miếng dán giữ �
 
 - **Tính chất trang và liên kết tiếp thị** — Đây là hướng dẫn chọn mua, không phải tư vấn y tế và không phải bài đánh giá được trả tiền. Liên kết mua là liên kết tiếp thị Shopee; chúng tôi có thể nhận hoa hồng nhỏ, giá bạn trả không đổi.
 - **Thông tin người bán chưa kiểm chứng** — Chất liệu, dung tích, kích thước, hướng dẫn đổ nước, đánh giá và số đã bán là nội dung trên trang sản phẩm Shopee (ngày 18 tháng 12 năm 2026); chúng tôi không thử nghiệm. Thông tin giấy phép khẩu trang ở cuối phần mô tả không liên quan đến túi sưởi này.
-- **Điều chúng tôi không tìm thấy** — Chúng tôi không tìm thấy dữ liệu chính thức có thể trích dẫn về quy định kiểm định túi sưởi cao su ở Đài Loan, nhiệt độ nước khuyến cáo, thời hạn dùng và lúc nên thay, nên trang này không kết luận. Đơn tối thiểu của shop và bảo hành cũng chưa kiểm tra.
+- **Điều chúng tôi không tìm thấy** — Chúng tôi không tìm thấy dữ liệu chính thức có thể trích dẫn về quy định kiểm định túi sưởi cao su ở Đài Loan, nhiệt độ nước khuyến cáo, thời hạn dùng và lúc nên thay, nên trang này không kết luận. Đơn tối thiểu của shop và bảo hành không được ghi ở trang sản phẩm lẫn trang chủ gian hàng (kiểm tra ngày 19/12/2026).
 - **Nguồn** — Trang web Bộ Y tế và Phúc lợi Đài Loan đăng lại khuyến cáo của Cục Sức khỏe Cộng đồng: "寒流再報到！驅寒保暖穩當行" (6/1/2021) và "冬季保暖不NG！4招護心過冬" (25/12/2024).
 
 ---

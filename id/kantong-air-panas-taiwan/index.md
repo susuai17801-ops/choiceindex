@@ -1,6 +1,6 @@
 # Kantong Air Panas (熱水袋) di Taiwan: Pilih Karet, Isi Berapa Penuh, Hindari Luka Bakar Suhu Rendah
 
-Terakhir diperbarui: 18 Desember 2026
+Terakhir diperbarui: 19 Desember 2026
 選品索引 ChoiceIndex — https://choiceindex.tw/id/
 
 Kantong air panas itu murah. Yang perlu diperhatikan bukan mereknya, tetapi cara memakainya agar tidak melepuh. Kami tidak mengujinya; isinya dirangkum dari peringatan Badan Kesehatan Masyarakat Taiwan dan keterangan penjual di Shopee.
@@ -26,11 +26,12 @@ Kantong air panas itu murah. Yang perlu diperhatikan bukan mereknya, tetapi cara
 - Kapasitas dan ukuran: tertulis 2 liter, panjang sekitar 35 cm, lebar sekitar 20 cm. Pikirkan dulu mau ditaruh di selimut atau dipeluk.
 - Cara mengisi: penjual menulis "isi air panas di bawah 70°C, sekitar delapan bagian penuh". Ini keterangan penjual, bukan anjuran resmi; kami tidak menemukan anjuran suhu air dari instansi resmi.
 - Sarung kain: halaman produk ini tidak menyebut sarung; kalau tidak ada, bungkus sendiri dengan handuk.
+- Minimal pesanan dan garansi: lihat halaman depan toko dan deskripsi produk; keduanya sering ditulis di sana, tidak selalu di kolom spesifikasi.
 - Retur: penjual menulis barang kebersihan pribadi tidak bisa ditukar atau dikembalikan setelah dibuka; ikuti halaman toko.
 
 ### 綠士REX kantong air panas karet 2 liter (Shopee)
 
-Info halaman produk Shopee (18 Desember 2026, harga dan promo bisa berubah): toko 「小桃子生活好康館」, bergabung 10 tahun, dikirim dari Wanhua, Taipei; rating 4,9 (363 ulasan), terjual 1.000+ (hanya kami kutip). Tertulis oleh penjual: karet alam, kapasitas 2 liter, panjang sekitar 35 cm, lebar sekitar 20 cm; petunjuk "isi air panas di bawah 70°C, sekitar delapan bagian penuh". Di bagian bawah deskripsi ada info izin masker medis yang tidak berhubungan dengan produk ini; kami tidak mengutipnya dan tidak menganggapnya izin kantong air panas ini. Kami tidak menguji.
+Info halaman produk Shopee (18 Desember 2026, harga dan promo bisa berubah): toko 「小桃子生活好康館」, bergabung 10 tahun, dikirim dari Wanhua, Taipei; rating 4,9 (363 ulasan), terjual 1.000+ (hanya kami kutip). Tertulis oleh penjual: karet alam, kapasitas 2 liter, panjang sekitar 35 cm, lebar sekitar 20 cm; petunjuk "isi air panas di bawah 70°C, sekitar delapan bagian penuh". Izin masker medis di bagian bawah deskripsi tidak berkaitan dengan produk ini dan tidak kami kutip. Minimal pesanan dan garansi tidak dicantumkan di halaman produk maupun halaman depan toko (dicek 19 Desember 2026). Kami tidak menguji.
 
 [Lihat kantong air panas / beli di Shopee →](https://s.shopee.tw/40ixyRIR99)
 
@@ -56,7 +57,7 @@ Mau yang sekali pakai, lihat [panduan koyo hangat](https://choiceindex.tw/id/pen
 
 - **Sifat halaman dan tautan afiliasi** — Ini panduan memilih, bukan saran medis dan bukan ulasan berbayar. Tautan beli adalah tautan afiliasi Shopee; kami mungkin menerima komisi kecil dan harga yang kamu bayar tidak berubah.
 - **Info penjual belum diperiksa** — Bahan, kapasitas, ukuran, petunjuk pengisian, ulasan, dan jumlah terjual adalah yang tertulis di halaman produk Shopee (18 Desember 2026); kami tidak mengujinya. Info izin masker di bagian bawah deskripsi tidak berkaitan dengan produk ini.
-- **Yang tidak kami temukan** — Kami tidak menemukan data resmi yang bisa dikutip tentang aturan pemeriksaan kantong air panas karet di Taiwan, anjuran suhu air, serta masa pakai dan waktu penggantian, jadi halaman ini tidak menyimpulkan. Pesanan minimum toko dan garansi juga belum dicek.
+- **Yang tidak kami temukan** — Kami tidak menemukan data resmi yang bisa dikutip tentang aturan pemeriksaan kantong air panas karet di Taiwan, anjuran suhu air, serta masa pakai dan waktu penggantian, jadi halaman ini tidak menyimpulkan. Minimal pesanan toko dan garansi tidak tercantum di halaman produk maupun halaman depan toko (dicek 19 Desember 2026).
 - **Sumber** — Situs Kementerian Kesehatan dan Kesejahteraan Taiwan, memuat peringatan Badan Kesehatan Masyarakat: "寒流再報到！驅寒保暖穩當行" (6 Januari 2021) dan "冬季保暖不NG！4招護心過冬" (25 Desember 2024).
 
 ---

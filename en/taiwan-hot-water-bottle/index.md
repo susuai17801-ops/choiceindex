@@ -1,6 +1,6 @@
 # Hot Water Bottles in Taiwan (熱水袋): Rubber Type, How Full to Fill, Avoiding Low-Temperature Burns
 
-Last updated: December 18, 2026
+Last updated: December 19, 2026
 選品索引 ChoiceIndex — https://choiceindex.tw/en/
 
 Hot water bottles are cheap. What matters is not the brand but how you use it so it does not burn. We did not test any; this page summarises warnings from Taiwan's Health Promotion Administration and the specs stated by a Shopee seller.
@@ -26,11 +26,12 @@ Hot water bottles are cheap. What matters is not the brand but how you use it so
 - Capacity and size: stated as 2 litres, about 35 cm long and 20 cm wide. Decide first whether it goes under the covers or in your arms.
 - Filling: the seller writes "fill with water below 70°C, about eight-tenths full". That is the seller's instruction, not an official recommendation; we found no official water temperature.
 - Cover: this listing does not mention a cloth cover; without one, wrap it in a towel yourself.
+- Minimum order and warranty: check the store home page and the description; both are often written there, not always in the spec field.
 - Returns: the seller writes that personal hygiene items cannot be returned once opened; the shop page governs.
 
 ### 綠士REX rubber hot water bottle, 2 litres (Shopee)
 
-Shopee listing information (December 18, 2026; prices and offers may change): shop 「小桃子生活好康館」, joined 10 years ago, ships from Wanhua, Taipei; rated 4.9 (363 reviews), 1,000+ sold (quoted only). Stated by the seller: natural rubber, 2 litre capacity, about 35 cm long and 20 cm wide, with the instruction "fill with water below 70°C, about eight-tenths full". The lower part of the description pastes medical mask permit details unrelated to this product; we do not quote them and do not treat them as this bottle's certification. We did not test it.
+Shopee listing information (December 18, 2026; prices and offers may change): shop 「小桃子生活好康館」, joined 10 years ago, ships from Wanhua, Taipei; rated 4.9 (363 reviews), 1,000+ sold (quoted only). Stated by the seller: natural rubber, 2 litre capacity, about 35 cm long and 20 cm wide, with the instruction "fill with water below 70°C, about eight-tenths full". The mask permit pasted at the end of the description is unrelated to this product and not quoted. No minimum order or warranty is stated on the product page or the store home page (checked December 19, 2026). We did not test it.
 
 [See the bottle / buy on Shopee →](https://s.shopee.tw/40ixyRIR99)
 
@@ -56,7 +57,7 @@ If you prefer disposable ones, see [our warming patch guide](https://choiceindex
 
 - **Nature of this page and affiliate links** — This is a buyer's guide, not medical advice or a paid review. The buy link is a Shopee affiliate link; we may receive a small commission and your price does not change.
 - **Seller information not verified** — Material, capacity, size, filling instruction, reviews and sales figures are what the Shopee listing showed on December 18, 2026; we did not test them. The mask permit details at the end of the description are unrelated to this bottle.
-- **What we did not find** — We found no citable official source on inspection rules for rubber hot water bottles in Taiwan, a recommended water temperature, or service life and replacement timing, so this page draws no conclusion. The shop's minimum order and warranty were not checked either.
+- **What we did not find** — We found no citable official source on inspection rules for rubber hot water bottles in Taiwan, a recommended water temperature, or service life and replacement timing, so this page draws no conclusion. The shop's minimum order and warranty are stated neither on the product page nor on the store home page (checked December 19, 2026).
 - **Sources** — Taiwan Ministry of Health and Welfare site, reposting Health Promotion Administration reminders: "寒流再報到！驅寒保暖穩當行" (January 6, 2021) and "冬季保暖不NG！4招護心過冬" (December 25, 2024).
 
 ---

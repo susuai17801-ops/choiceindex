@@ -1,6 +1,6 @@
 # Nồi lẩu điện (nồi nấu nhanh) ở Đài Loan: Cách đọc nhãn 110V 60Hz và công suất, lưu ý khi nấu lẩu ở ký túc xá mùa đông và dịp Tết (電火鍋)
 
-Cập nhật lần cuối: 17 tháng 12 năm 2026
+Cập nhật lần cuối: 19 tháng 12 năm 2026
 選品索引 ChoiceIndex — https://choiceindex.tw/vi/
 
 Trời lạnh dần và Tết Nguyên đán (6/2/2027) cũng sắp tới. Bạn muốn nấu một nồi lẩu hay nồi canh nóng ở ký túc xá hay phòng trọ bằng nồi lẩu điện? Nồi lẩu điện là thiết bị tỏa nhiệt dùng điện, nên giống máy sấy tóc và máy sấy giày, bạn phải để ý Đài Loan dùng 110V, 60Hz: nồi 220V mang từ quê sang không cắm thẳng được, và sản phẩm ghi “110V” thì thông số trên trang bán hàng cũng chưa chắc nhất quán. Trang này nói điện áp ở Đài Loan và cách đọc nhãn thiết bị, rồi những điều cần xem khi mua (gồm phần dấu kiểm định mà chúng tôi tìm được và chưa tìm được), cuối cùng gợi ý một nồi nấu nhanh mà người bán ghi là 110V, đồng thời nêu những chỗ chúng tôi chưa tìm được.
@@ -30,7 +30,8 @@ Hãy xem nhãn trên thân máy trước. Nồi lẩu điện chỉ ghi 220V–2
 ## Khi mua nồi lẩu điện (nồi nấu nhanh), cần xem gì
 
 - **Nhãn điện áp, tần số, công suất** — Hãy chắc chắn nhãn ghi 110V, 60Hz; nếu có hai mức lửa thì xem lửa nhỏ và lửa lớn là bao nhiêu watt. Một trang sản phẩm đôi khi dán nhiều đoạn thông số; nếu điện áp hoặc tần số giữa các đoạn khác nhau, hãy hỏi người bán đoạn nào là của loại bạn sẽ nhận, đừng tự đoán.
-- **Dấu kiểm định sản phẩm** — Trong “Nguyên tắc xác định hàng điện bắt buộc kiểm định” của BSMI (Cục Tiêu chuẩn, Đo lường và Kiểm nghiệm Đài Loan; sửa đổi 15/4/2024), mục 39 là “nồi điện (chảo xào, nồi hầm, tô điện, nồi chiên dưới 5 lít, chảo, nồi nấu và nồi áp suất…)”, chức năng ghi là “thiết bị dùng điện nhiệt để đun nấu thức ăn”. Chúng tôi tìm các từ “火鍋” và “快煮” trong toàn văn: chữ “電火鍋” hay “快煮鍋” không xuất hiện (“快煮” chỉ có ở mục 43, ấm đun nước điện). Nồi lẩu điện loại này có thuộc mục 39 hay không, chúng tôi không tìm được giải thích chính thức nên không kết luận; muốn chắc, hãy liên hệ BSMI. Ở trang sản phẩm gợi ý của chúng tôi, mục thông số và phần mô tả đều ghi “BSMI: R46240”; đó là người bán ghi, chúng tôi chưa đối chiếu với cơ sở dữ liệu chính thức.
+- **Dấu kiểm định sản phẩm** — Trong “Nguyên tắc xác định hàng điện bắt buộc kiểm định” của BSMI (Cục Tiêu chuẩn, Đo lường và Kiểm nghiệm Đài Loan; sửa đổi 15/4/2024), mục 39 là “nồi điện (chảo xào, nồi hầm, tô điện, nồi chiên dưới 5 lít, chảo, nồi nấu và nồi áp suất…)”, chức năng ghi là “thiết bị dùng điện nhiệt để đun nấu thức ăn”. Chúng tôi tìm các từ “火鍋” và “快煮” trong toàn văn: chữ “電火鍋” hay “快煮鍋” không xuất hiện (“快煮” chỉ có ở mục 43, ấm đun nước điện). Nồi lẩu điện loại này có thuộc mục 39 hay không, chúng tôi không tìm được giải thích chính thức nên không kết luận; muốn chắc, hãy liên hệ BSMI.
+- **Mức đặt hàng tối thiểu và bảo hành** — Xem trang chủ gian hàng để biết mức đặt hàng tối thiểu và trang sản phẩm xem có ghi bảo hành không; hai mục này thường nằm ở trang chủ gian hàng hoặc phần mô tả, không phải lúc nào cũng ở mục thông số.
 - **Dung tích và phiên bản** — Sản phẩm kiểu này thường có dung tích 2L, 3L và phiên bản có hoặc không có xửng hấp. Một dung tích hợp cho mấy người thì chúng tôi không có căn cứ đáng tin, nên gợi ý của người bán chỉ để tham khảo; vừa mặt bàn hay chỗ cất của bạn hay không thì xem kích thước chính xác hơn xem số người.
 - **Chất liệu và giới hạn khi vệ sinh** — Người bán ghi: phần đáy nồi tản nhiệt tuyệt đối không để dính nước hoặc ngâm nước vì sẽ chập điện; khi rửa nghiêng nồi, tráng bằng nước và nước rửa chén rồi lau khô; không dùng dụng cụ nấu bằng sắt vì làm xước lớp chống dính; không khuyên dùng miếng cọ thép. Dữ liệu an toàn về lớp chống dính và vật liệu lòng nồi thì chúng tôi chưa tìm được.
 
@@ -38,7 +39,7 @@ Hãy xem nhãn trên thân máy trước. Nồi lẩu điện chỉ ghi 220V–2
 
 ### 個人快煮鍋／電煮鍋 (nồi nấu nhanh cá nhân; người bán ghi 110V 60Hz, Shopee · 水哥全球購)
 
-Thông tin gian hàng Shopee (hiển thị ngày 17/12/2026; giá và khuyến mãi có thể thay đổi): gian hàng “水哥全球購”, trang sản phẩm có nhãn Shopee Ưu tiên (蝦皮優選); khối thông tin gian hàng hiển thị khoảng 113 nghìn đánh giá, tham gia Shopee khoảng 9 năm, khoảng 381 sản phẩm, khoảng 70 nghìn người theo dõi, tỷ lệ phản hồi chat 86%; sản phẩm này được 4,8 sao với 697 đánh giá, đã bán hơn 2.000 (chúng tôi chỉ trích dẫn, không kiểm tra từng đánh giá); gửi từ Trúc Đông, huyện Tân Trúc (新竹縣竹東鎮). Sản phẩm có dung tích 2L và 3L, cùng các phiên bản không xửng hấp, có xửng PP, và có xửng inox 304 (đều ghi tặng sạn nấu ăn). Thông tin sản phẩm (người bán ghi, chúng tôi chưa xác minh): điện áp 110V, tần số 60Hz, công suất lửa nhỏ 400W / lửa lớn 700W, núm xoay cơ, chất liệu PP + đá maifan, lòng nồi chống dính, nặng khoảng 800 gram, đường kính 20/22 cm, chiều cao nồi 11 cm (người bán ghi kích thước đo thủ công), BSMI: R46240. Cần lưu ý: có nhiều phiên bản nhưng thông số chỉ có một đoạn, kích thước 2L và 3L ghi cạnh nhau bằng dấu gạch chéo nên chúng tôi không biết công suất các phiên bản có giống nhau không; mục thông số sản phẩm không có mục bảo hành. Tiêu đề sản phẩm ghi “gia nhiệt nhanh nhất” và phần mô tả ghi “không dùng lửa nên an toàn hơn”; người bán không giải thích căn cứ nên chúng tôi không trích dẫn, và cũng chưa thử thời gian gia nhiệt. Chúng tôi chưa đối chiếu số BSMI với cơ sở dữ liệu chính thức và chưa vào trang chủ gian hàng để xem mức đặt hàng tối thiểu. Bảo hành và đổi trả theo trang của gian hàng.
+Thông tin gian hàng Shopee (hiển thị ngày 17/12/2026; giá và khuyến mãi có thể thay đổi): gian hàng “水哥全球購”, trang sản phẩm có nhãn Shopee Ưu tiên (蝦皮優選); khối thông tin gian hàng hiển thị khoảng 113 nghìn đánh giá, tham gia Shopee khoảng 9 năm, khoảng 381 sản phẩm, khoảng 70 nghìn người theo dõi, tỷ lệ phản hồi chat 86%; sản phẩm này được 4,8 sao với 697 đánh giá, đã bán hơn 2.000 (chúng tôi chỉ trích dẫn, không kiểm tra từng đánh giá); gửi từ Trúc Đông, huyện Tân Trúc (新竹縣竹東鎮). Sản phẩm có dung tích 2L và 3L, cùng các phiên bản không xửng hấp, có xửng PP, và có xửng inox 304 (đều ghi tặng sạn nấu ăn). Thông tin sản phẩm (người bán ghi, chúng tôi chưa xác minh): điện áp 110V, tần số 60Hz, công suất lửa nhỏ 400W / lửa lớn 700W, núm xoay cơ, chất liệu PP + đá maifan, lòng nồi chống dính, nặng khoảng 800 gram, đường kính 20/22 cm, chiều cao nồi 11 cm (người bán ghi kích thước đo thủ công). Cần lưu ý: có nhiều phiên bản nhưng thông số chỉ có một đoạn, kích thước 2L và 3L ghi cạnh nhau bằng dấu gạch chéo nên chúng tôi không biết công suất các phiên bản có giống nhau không. Không thấy mức đặt hàng tối thiểu (trang chủ gian hàng chỉ có ngưỡng mã giảm giá), không ghi bảo hành, và mục lưu ý mua hàng nói đặt nhầm thông số thì không đổi trả (kiểm tra ngày 19/12/2026; người bán ghi, theo trang của gian hàng). Chúng tôi chưa thử thời gian gia nhiệt.
 
 [Xem sản phẩm / mua trên Shopee →](https://s.shopee.tw/6q37jkAJlY)
 
@@ -48,7 +49,7 @@ Thông tin gian hàng Shopee (hiển thị ngày 17/12/2026; giá và khuyến m
 - Kích thước có nhiều con số (đường kính, tổng chiều rộng, chiều cao nồi; người bán ghi đo thủ công). Có vừa mặt bàn hoặc chỗ cất của bạn không?
 - Ổ cắm ở nhà hoặc ký túc xá phải cấp được 110V; nếu dùng ổ cắm kéo dài thì xem định mức trước, và đừng dùng chung một ổ cắm kéo dài với máy sưởi hay ấm đun nước.
 - Khi nhận hàng, xem điện áp, tần số, công suất và dấu kiểm định trên thân máy, rồi đọc sách hướng dẫn.
-- Bảo hành và đổi trả theo trang của gian hàng; hãy chụp màn hình lưu lại trước khi đặt hàng (mục thông số không có bảo hành).
+- Mức đặt hàng tối thiểu, bảo hành và đổi trả theo trang của gian hàng; hãy chụp màn hình lưu lại trước khi đặt hàng.
 
 ## Khi sử dụng
 
@@ -71,18 +72,15 @@ Hãy xem nhãn trên thân máy trước. Loại chỉ ghi 220V–240V có đi�
 **Nồi lẩu điện có bắt buộc phải có dấu kiểm định BSMI không?**
 Trong danh mục hàng điện bắt buộc kiểm định của BSMI (sửa đổi tháng 4/2024), mục 39 là nồi điện, nồi nấu và các thiết bị tương tự dùng điện nhiệt để đun nấu thức ăn; chúng tôi tìm “火鍋” và “快煮” trong toàn văn và không thấy chữ “電火鍋” hay “快煮鍋”. Nồi lẩu điện loại này có thuộc diện bắt buộc kiểm định hay không, chúng tôi không tìm được giải thích chính thức nên không kết luận; hãy liên hệ BSMI để chắc chắn.
 
-**Số BSMI ghi trên trang sản phẩm có đáng tin không?**
-Trang sản phẩm gợi ý ghi R46240. Đó là người bán ghi và chúng tôi chưa đối chiếu với cơ sở dữ liệu chính thức nên không thể đảm bảo; khi nhận hàng, hãy xem trên thân máy hoặc bao bì có ghi không, hoặc liên hệ BSMI để tra cứu.
-
 **Nên chọn 2L hay 3L?**
 Gợi ý của người bán: 2L cho một người, 3L cho gia đình hoặc người hay nấu canh, lẩu; đó là ý kiến của người bán, chúng tôi không có căn cứ đáng tin để nói mấy người thì vừa, nên hãy tự xem chỗ trên bàn và lượng bạn thường nấu.
 
-**Sản phẩm này có mức đặt hàng tối thiểu không?**
-Chúng tôi chưa vào trang chủ gian hàng nên không biết có mức tối thiểu hay không; ảnh mô tả và ảnh lưu ý đặt hàng cũng chưa xem từng ảnh. Quy định mới nhất theo trang của gian hàng.
+**Sản phẩm này có mức đặt hàng tối thiểu và bảo hành không?**
+Trang chủ gian hàng chỉ có ngưỡng mã giảm giá (không phải mức đặt hàng tối thiểu), trang sản phẩm không ghi mức tối thiểu và không ghi bảo hành (kiểm tra ngày 19/12/2026; người bán ghi). Quy định mới nhất theo trang của gian hàng.
 
 ## Những gì chúng tôi tìm được và chưa tìm được
 
-Đã tìm được: thông tin người bán trên trang sản phẩm gợi ý (17/12/2026); “Tiêu chuẩn điện áp và tần số cấp điện” của Bộ Kinh tế (sửa đổi 12/6/2017; đọc từ tài liệu gốc ngày 22/11/2026); “Nguyên tắc xác định hàng điện bắt buộc kiểm định” của BSMI (sửa đổi 15/4/2024; đọc từ tài liệu gốc ngày 17/12/2026; mục 39 là nồi điện và nồi nấu, không có chữ “電火鍋”). Chưa tìm được: nồi lẩu điện loại này có thuộc diện bắt buộc kiểm định không, số BSMI trên trang sản phẩm đã được đối chiếu với cơ sở dữ liệu chính thức chưa, các phiên bản có cùng công suất không, thời gian gia nhiệt và công suất thực tế, dữ liệu an toàn của lớp chống dính và vật liệu lòng nồi, nội dung các đánh giá ít sao, ảnh mô tả và ảnh lưu ý đặt hàng, mức đặt hàng tối thiểu của gian hàng, bảo hành, và giới hạn dòng điện của ổ cắm và ổ cắm kéo dài thông thường ở Đài Loan (trang này chỉ nhắc xem định mức của ổ cắm kéo dài). Bảo hành và đổi trả theo trang của gian hàng.
+Đã tìm được: thông tin người bán trên trang sản phẩm gợi ý (17/12/2026) và mức đặt hàng tối thiểu, bảo hành, đổi trả ở trang chủ gian hàng và phần mô tả (19/12/2026); “Tiêu chuẩn điện áp và tần số cấp điện” của Bộ Kinh tế (sửa đổi 12/6/2017; đọc từ tài liệu gốc ngày 22/11/2026); “Nguyên tắc xác định hàng điện bắt buộc kiểm định” của BSMI (sửa đổi 15/4/2024; đọc từ tài liệu gốc ngày 17/12/2026; mục 39 là nồi điện và nồi nấu, không có chữ “電火鍋”). Chưa tìm được: nồi lẩu điện loại này có thuộc diện bắt buộc kiểm định không, các phiên bản có cùng công suất không, thời gian gia nhiệt và công suất thực tế, dữ liệu an toàn của lớp chống dính và vật liệu lòng nồi, nội dung các đánh giá ít sao, ảnh mô tả và ảnh lưu ý đặt hàng, và giới hạn dòng điện của ổ cắm và ổ cắm kéo dài thông thường ở Đài Loan (trang này chỉ nhắc xem định mức của ổ cắm kéo dài). Bảo hành và đổi trả theo trang của gian hàng.
 
 ---
 選品索引 ChoiceIndex — giúp bạn so sánh trước khi mua. Không phải quảng cáo trả tiền.
