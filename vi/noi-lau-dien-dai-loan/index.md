@@ -41,7 +41,7 @@ Hãy xem nhãn trên thân máy trước. Nồi lẩu điện chỉ ghi 220V–2
 
 Thông tin gian hàng Shopee (hiển thị ngày 17/12/2026; giá và khuyến mãi có thể thay đổi): gian hàng “水哥全球購”, trang sản phẩm có nhãn Shopee Ưu tiên (蝦皮優選); khối thông tin gian hàng hiển thị khoảng 113 nghìn đánh giá, tham gia Shopee khoảng 9 năm, khoảng 381 sản phẩm, khoảng 70 nghìn người theo dõi, tỷ lệ phản hồi chat 86%; sản phẩm này được 4,8 sao với 697 đánh giá, đã bán hơn 2.000 (chúng tôi chỉ trích dẫn, không kiểm tra từng đánh giá); gửi từ Trúc Đông, huyện Tân Trúc (新竹縣竹東鎮). Sản phẩm có dung tích 2L và 3L, cùng các phiên bản không xửng hấp, có xửng PP, và có xửng inox 304 (đều ghi tặng sạn nấu ăn). Thông tin sản phẩm (người bán ghi, chúng tôi chưa xác minh): điện áp 110V, tần số 60Hz, công suất lửa nhỏ 400W / lửa lớn 700W, núm xoay cơ, chất liệu PP + đá maifan, lòng nồi chống dính, nặng khoảng 800 gram, đường kính 20/22 cm, chiều cao nồi 11 cm (người bán ghi kích thước đo thủ công). Cần lưu ý: có nhiều phiên bản nhưng thông số chỉ có một đoạn, kích thước 2L và 3L ghi cạnh nhau bằng dấu gạch chéo nên chúng tôi không biết công suất các phiên bản có giống nhau không. Không thấy mức đặt hàng tối thiểu (trang chủ gian hàng chỉ có ngưỡng mã giảm giá), không ghi bảo hành, và mục lưu ý mua hàng nói đặt nhầm thông số thì không đổi trả (kiểm tra ngày 19/12/2026; người bán ghi, theo trang của gian hàng). Chúng tôi chưa thử thời gian gia nhiệt.
 
-[Xem sản phẩm / mua trên Shopee →](https://s.shopee.tw/6q37jkAJlY)
+[Xem sản phẩm / mua trên Shopee →](https://s.shopee.tw/6fjk5JVITS)
 
 ## Trước khi đặt hàng, hãy kiểm tra
 

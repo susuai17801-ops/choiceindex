@@ -33,7 +33,7 @@ Túi sưởi nước nóng rất rẻ. Điều cần để ý không phải là 
 
 Thông tin trang sản phẩm Shopee (ngày 18 tháng 12 năm 2026, giá và khuyến mãi có thể thay đổi): shop 「小桃子生活好康館」, tham gia 10 năm, gửi từ Vạn Hoa, Đài Bắc; điểm 4,9 (363 đánh giá), đã bán 1.000+ (chúng tôi chỉ trích dẫn). Người bán ghi: cao su tự nhiên, dung tích 2 lít, dài khoảng 35 cm, rộng khoảng 20 cm; hướng dẫn "đổ nước nóng dưới 70°C, khoảng tám phần đầy". Giấy phép khẩu trang y tế dán ở cuối phần mô tả không liên quan đến sản phẩm này và chúng tôi không trích dẫn. Mức đặt hàng tối thiểu và bảo hành không được ghi ở trang sản phẩm lẫn trang chủ gian hàng (kiểm tra ngày 19/12/2026). Chúng tôi không thử nghiệm.
 
-[Xem túi sưởi / mua trên Shopee →](https://s.shopee.tw/40ixyRIR99)
+[Xem túi sưởi / mua trên Shopee →](https://s.shopee.tw/2LakvU3Scy)
 
 ## Câu hỏi thường gặp
 

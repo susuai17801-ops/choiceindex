@@ -41,7 +41,7 @@ Look at the label on the body first. An electric hot pot marked only 220V–240V
 
 Shopee store information (shown on December 17, 2026; prices and promotions may change): the store is “水哥全球購”, and the product page carries the Shopee Preferred (蝦皮優選) label; the store block shows about 113 thousand reviews, about 9 years on Shopee, about 381 products, about 70 thousand followers, and an 86% chat response rate; this product is rated 4.8 with 697 reviews and more than 2,000 sold (we only quote this and did not check individual reviews); it ships from Zhudong, Hsinchu County (新竹縣竹東鎮). It comes in 2L and 3L, with versions with no steamer, a PP steamer, or a 304 stainless steel steamer (all listed with a free spatula). Product information (seller's listing, not verified by us): rated voltage 110V, frequency 60Hz, power 400W low / 700W high, mechanical dial, PP plus maifan-stone material, non-stick inner pot, weight about 800 g, diameter 20/22 cm, pot height 11 cm (the seller notes the sizes are measured by hand). Things to note: there are several versions but only one spec block, the 2L and 3L sizes are written side by side with a slash so we cannot tell whether the power is the same for every version. No minimum order amount is shown (the store home page lists only coupon thresholds), no warranty is stated, and the purchase notice says no returns if you order the wrong spec (checked December 19, 2026; seller's statements, the store page governs). We did not test heating time.
 
-[View product / buy on Shopee →](https://s.shopee.tw/6q37jkAJlY)
+[View product / buy on Shopee →](https://s.shopee.tw/60U3I6kHpg)
 
 ## Before You Order, Check These
 

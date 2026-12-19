@@ -33,7 +33,7 @@ Hot water bottles are cheap. What matters is not the brand but how you use it so
 
 Shopee listing information (December 18, 2026; prices and offers may change): shop 「小桃子生活好康館」, joined 10 years ago, ships from Wanhua, Taipei; rated 4.9 (363 reviews), 1,000+ sold (quoted only). Stated by the seller: natural rubber, 2 litre capacity, about 35 cm long and 20 cm wide, with the instruction "fill with water below 70°C, about eight-tenths full". The mask permit pasted at the end of the description is unrelated to this product and not quoted. No minimum order or warranty is stated on the product page or the store home page (checked December 19, 2026). We did not test it.
 
-[See the bottle / buy on Shopee →](https://s.shopee.tw/40ixyRIR99)
+[See the bottle / buy on Shopee →](https://s.shopee.tw/6q3AHlm8GZ)
 
 ## FAQ
 

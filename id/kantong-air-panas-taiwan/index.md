@@ -33,7 +33,7 @@ Kantong air panas itu murah. Yang perlu diperhatikan bukan mereknya, tetapi cara
 
 Info halaman produk Shopee (18 Desember 2026, harga dan promo bisa berubah): toko 「小桃子生活好康館」, bergabung 10 tahun, dikirim dari Wanhua, Taipei; rating 4,9 (363 ulasan), terjual 1.000+ (hanya kami kutip). Tertulis oleh penjual: karet alam, kapasitas 2 liter, panjang sekitar 35 cm, lebar sekitar 20 cm; petunjuk "isi air panas di bawah 70°C, sekitar delapan bagian penuh". Izin masker medis di bagian bawah deskripsi tidak berkaitan dengan produk ini dan tidak kami kutip. Minimal pesanan dan garansi tidak dicantumkan di halaman produk maupun halaman depan toko (dicek 19 Desember 2026). Kami tidak menguji.
 
-[Lihat kantong air panas / beli di Shopee →](https://s.shopee.tw/40ixyRIR99)
+[Lihat kantong air panas / beli di Shopee →](https://s.shopee.tw/6q3AHjnURN)
 
 ## Pertanyaan Umum
 
