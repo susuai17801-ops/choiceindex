@@ -48,6 +48,7 @@ We write comparison guides for things people in Taiwan buy all the time. Before 
 - [Quad Canes in Taiwan (四腳拐杖) — height, base size and subsidy caps](https://choiceindex.tw/en/taiwan-quad-cane/) — available
 - [Electric Hot Pots in Taiwan (電火鍋) — reading 110V 60Hz and wattage labels, hot pot in a dorm](https://choiceindex.tw/en/taiwan-electric-hot-pot-110v/) — available
 - [Hot Water Bottles in Taiwan (熱水袋) — rubber type, how full to fill, low-temperature burns](https://choiceindex.tw/en/taiwan-hot-water-bottle/) — available
+- [Step-Up Transformers in Taiwan (升壓器) — read the label, match watts to the safe load](https://choiceindex.tw/en/taiwan-step-up-transformer/) — available
 - [Ant Bait in Taiwan (螞蟻餌劑) — bait station or gel? how to choose and reporting fire ants](https://choiceindex.tw/en/taiwan-ant-bait/) — available
 - [Car Wax in Taiwan (車蠟) — can you use it on a scooter or electric scooter? reading 黑刁底 and cleaner wax](https://choiceindex.tw/en/taiwan-car-cleaner-wax/) — available
 - [Transfer Belts for Older Adults in Taiwan (移位腰帶) — what the official assistive-device form says, size, handles and leg strap](https://choiceindex.tw/en/transfer-belt-taiwan/) — available
