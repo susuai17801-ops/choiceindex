@@ -25,7 +25,7 @@
 ### [洗衣槽清潔劑怎麼選？活氧粉劑、氯系液態與每次成本完整比較](https://choiceindex.tw/guides/washing-machine-cleaner/)
 傳統浸泡型／免浸泡活氧粉劑／液態氯系三種類型比較，pH值與安全使用提醒、每次成本怎麼算，附選購檢查清單。
 
-### [垃圾袋怎麼選？尺寸、實心與抽取式、每張成本完整比較](https://choiceindex.tw/guides/garbage-bags/)
+### [垃圾袋尺寸對照表：市售清潔袋與雙北專用袋（公升／公分）](https://choiceindex.tw/guides/garbage-bags/)
 常見尺寸與容量對照、實心與抽取式差別、每張成本怎麼算，附縣市專用袋提醒與選購檢查清單。
 
 ### [蟑螂餌劑怎麼選？餌盒、膠餌、噴劑差在哪與每個成本完整比較](https://choiceindex.tw/guides/cockroach-bait/)
