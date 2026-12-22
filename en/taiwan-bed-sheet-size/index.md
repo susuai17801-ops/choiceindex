@@ -35,6 +35,8 @@ Diagram: the top compares a Taiwan mattress length (about 188 cm) with a common 
 - **Depth** — Measure the mattress thickness from top to bottom; include any mattress protector or thin topper. The seller of our pick says this sheet fits mattresses up to about 30 cm thick.
 - **Width** — A 3 尺 bed (about 91 cm) with a 3.5 尺 sheet (listed at 105 cm) has about 14 cm extra width; the elastic pulls it in, but it may be a little loose.
 
+Still need a mattress, or measuring a dorm bed? Start with [Taiwan dorm mattress sizes](https://choiceindex.tw/en/taiwan-dorm-mattress-size/)
+
 > This page is a buyer's guide, not a paid review of a specific product. The links below are Shopee affiliate links. If you buy through them, we may receive a small commission. The price you pay does not change.
 
 ### 【鈁鋌床包寢具】Taiwan-made velvet fitted sheet set (single 3.5 尺 / double 5 尺 / 6 尺 / 6×7 尺, Shopee)

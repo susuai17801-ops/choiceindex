@@ -35,6 +35,8 @@ Minh họa: phía trên so sánh chiều dài nệm Đài Loan (khoảng 188 cm)
 - **Chiều cao** — Đo độ dày nệm từ trên xuống dưới; nếu có thêm tấm bảo vệ nệm hoặc tấm lót mỏng thì tính cả vào. Theo thông tin người bán, ga này có thể bọc nệm dày khoảng 30 cm.
 - **Chiều rộng** — Giường 3 尺 (khoảng 91 cm) dùng ga 3,5 尺 (người bán ghi 105 cm) sẽ rộng hơn khoảng 14 cm; dây thun kéo lại nhưng có thể hơi lỏng.
 
+Chưa mua nệm và cần đo giường ký túc xá? Xem trước [kích thước nệm ký túc xá ở Đài Loan](https://choiceindex.tw/vi/nem-ky-tuc-xa-dai-loan/)
+
 > Trang này chỉ là hướng dẫn cho người mua, không phải bài đánh giá trả phí cho một sản phẩm cụ thể. Các liên kết bên dưới là liên kết tiếp thị liên kết của Shopee. Nếu bạn mua qua liên kết này, chúng tôi có thể nhận một khoản hoa hồng nhỏ. Giá bạn trả không thay đổi.
 
 ### 【鈁鋌床包寢具】Bộ ga bọc nệm vải nhung sản xuất tại Đài Loan (đơn 3,5 尺 / đôi 5 尺 / 6 尺 / 6×7 尺, Shopee)

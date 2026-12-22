@@ -35,6 +35,8 @@ Ilustrasi: bagian atas membandingkan panjang kasur Taiwan (sekitar 188 cm) denga
 - **Tinggi** — Ukur tebal kasur dari atas ke bawah; kalau memakai pelindung kasur atau topper tipis, hitung juga. Penjual produk rekomendasi menulis sprei ini bisa membungkus kasur setinggi sekitar 30 cm.
 - **Lebar** — Kasur 3 尺 (sekitar 91 cm) yang memakai sprei 3,5 尺 (ditulis penjual 105 cm) akan kelebihan sekitar 14 cm di lebar; karet akan menariknya, tetapi mungkin agak longgar.
 
+Belum punya kasur dan perlu mengukur ranjang asrama? Lihat dulu [ukuran kasur asrama di Taiwan](https://choiceindex.tw/id/kasur-asrama-taiwan/)
+
 > Halaman ini hanya panduan untuk pembeli, bukan ulasan berbayar untuk produk tertentu. Tautan di bawah adalah tautan afiliasi Shopee. Kalau Anda membeli lewat tautan ini, kami bisa menerima komisi kecil. Harga yang Anda bayar tidak berubah.
 
 ### 【鈁鋌床包寢具】Set sprei karet bahan velvet buatan Taiwan (single 3,5 尺 / double 5 尺 / 6 尺 / 6×7 尺, Shopee)
