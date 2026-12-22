@@ -1,6 +1,6 @@
 # Buying a Suitcase in Taiwan: 20-Inch Cabin and 29-Inch Checked Sizes vs. China Airlines, EVA Air, Tigerair Taiwan and VietJet Rules
 
-Last updated: November 29, 2026
+Last updated: December 22, 2026
 選品索引 ChoiceIndex — https://choiceindex.tw/en/
 
 When you buy a suitcase in Taiwan before a trip home, the worst surprise is finding out at the airport that your cabin bag is too big or your checked bag is over the size limit. “20-inch” and “29-inch” are only rough sizes; airlines look at centimeters and kilograms. This page first summarizes the size and weight rules on four airlines' official websites, then the points to check, and finally compares, row by row, the seller-listed sizes of the suitcase we found: the TILLAK front-opening suitcase on Shopee Taiwan (20, 25 and 29 inches on one product page).
@@ -10,7 +10,7 @@ When you buy a suitcase in Taiwan before a trip home, the worst surprise is find
 | Airline | Cabin bag (carry-on) | Checked baggage |
 |---|---|---|
 | China Airlines | 56×36×23 cm, or a total of 115 cm; no more than 7 kg per piece (economy: 1 carry-on + 1 personal item) | Each piece within 158 cm total; on its own flights, a piece over 32 kg is not accepted; number of pieces depends on route and class |
-| EVA Air | Each dimension up to 56×36×23 cm, or a total of no more than 115 cm; economy: 1 piece, up to 7 kg. The website warns that “chubby” suitcases may not fit the overhead bin because they are too deep, even within 115 cm | Short-haul Asia economy 1–2 pieces depending on fare, 23 kg each; pieces over 32 kg must be repacked into separate bags; over 292 cm or 45 kg cannot be checked |
+| EVA Air | Each dimension up to 56×36×23 cm, or a total of no more than 115 cm; economy: 1 piece, up to 7 kg. The website warns that “chubby” suitcases may not fit the overhead bin because they are too deep, even within 115 cm | Short-haul Asia economy 1–2 pieces depending on fare, 23 kg each; pieces over 32 kg must be repacked into separate bags; a total over 158 cm and up to 203 cm costs one excess-baggage fee per piece; over 292 cm or 45 kg cannot be checked |
 | Tigerair Taiwan | 54×38×23 cm, including wheels and handles; carry-on plus personal item no more than 10 kg in total; even if the size fits, a bag judged unable to be stowed at the gate must be checked | Each piece must have a total of no more than 203 cm, no individual side over 100 cm, and a maximum weight of 30 kg |
 | VietJet | Main cabin bag up to 56×36×23 cm; total cabin baggage no more than 7 kg (depending on fare and route) | Standard checked baggage no more than 32 kg per piece, size no more than 119×119×81 cm |
 
@@ -64,7 +64,7 @@ Shopee store information (as shown on November 29, 2026; prices and promotions m
 ## Official Sources: The Airline Rules We Read
 
 - **China Airlines (read November 14, 2026)** — Checked baggage page: the total length, width and height of each piece must be within 158 cm; on flights operated by China Airlines/Mandarin Airlines, a piece over 32 kg (70 lb) cannot be checked; the number of economy pieces depends on route and booking class. Carry-on page: economy passengers may bring 1 carry-on and 1 personal item; the carry-on may not exceed 56×36×23 cm or a total of 115 cm, and no more than 7 kg per piece.
-- **EVA Air (read November 29, 2026)** — Carry-on page: premium economy/economy passengers may bring one cabin bag under 7 kg, each side up to 23×36×56 cm or a total of no more than 115 cm; it also warns that “chubby” or sports suitcases may not fit the overhead bin because they are too deep even within 115 cm, and should be checked. Checked baggage page: short-haul Asia economy two or one piece depending on fare, 23 kg each; a piece over 32 kg must be repacked. General information: baggage over 292 cm in total or 45 kg cannot be checked.
+- **EVA Air (read November 29, 2026)** — Carry-on page: premium economy/economy passengers may bring one cabin bag under 7 kg, each side up to 23×36×56 cm or a total of no more than 115 cm; it also warns that “chubby” or sports suitcases may not fit the overhead bin because they are too deep even within 115 cm, and should be checked. Checked baggage page: short-haul Asia economy two or one piece depending on fare, 23 kg each; a piece over 32 kg must be repacked. General information: baggage over 292 cm in total or 45 kg cannot be checked. Excess baggage page (read December 22, 2026): over 158 cm and up to 203 cm costs one excess-baggage fee per piece; over 203 cm and up to 292 cm costs three.
 - **Tigerair Taiwan (read November 29, 2026)** — Baggage page: each cabin bag is limited to 54 cm long, 38 cm wide and 23 cm high, including wheels and handles; carry-on plus personal items may not exceed 10 kg in total; even if the size fits, a bag judged unable to be stowed at the gate must be checked. Checked baggage: each piece within 203 cm total, no side over 100 cm, no more than 30 kg.
 - **VietJet (read November 29, 2026, Vietnamese official site)** — Each passenger may bring one main cabin bag and/or one small bag, with a combined weight of no more than 7 kg (depending on fare and route); the main cabin bag is up to 56×36×23 cm. Standard checked baggage is no more than 32 kg per piece and no more than 119×119×81 cm.
 - **Other airlines** — Other airlines (including low-cost carriers) fly from Taiwan to Southeast Asia and South Asia, and their rules may differ; we did not check each one, so see your airline's official website.
@@ -75,7 +75,7 @@ Shopee store information (as shown on November 29, 2026; prices and promotions m
 Not always. Airlines look at centimeters, not inches. For example, the recommended 20-inch suitcase is about 55×35×24 cm according to the seller: compared with Tigerair's 54×38×23 cm (including wheels), it is over; compared with China Airlines' and EVA Air's 115 cm total, it is within the limit at 114 cm unexpanded but over when expanded. Compare your suitcase's real size with your airline's official website.
 
 **What is the maximum checked suitcase size from Taiwan?**
-It differs by airline. China Airlines: each piece within 158 cm total; Tigerair: within 203 cm, no side over 100 cm; VietJet: within 119×119×81 cm; EVA Air: over 292 cm cannot be checked. The weight also depends on your ticket's allowance.
+It differs by airline. China Airlines: each piece within 158 cm total; Tigerair: within 203 cm, no side over 100 cm; VietJet: within 119×119×81 cm; EVA Air: over 158 cm costs an excess-baggage fee, and over 292 cm cannot be checked. The weight also depends on your ticket's allowance.
 
 **Does the suitcase's own weight count?**
 Yes. Airlines weigh the whole bag, including the suitcase itself. The seller of the recommended suitcase lists about 3 kg for the 20-inch and about 5.2 kg for the 29-inch.
@@ -88,7 +88,7 @@ The seller of the recommended suitcase writes that the keyhole on the lock is fo
 
 ## What We Found and Did Not Find
 
-What we found: the baggage rules on the official websites of China Airlines (read November 14, 2026), EVA Air, Tigerair Taiwan and VietJet (read November 29, 2026); the seller's listing on the recommended suitcase's product page and description images (November 29, 2026). What we did not find: other airlines' rules on routes to Southeast Asia (including low-cost carriers), EVA Air's size limit per checked piece, whether the recommended suitcase's sizes include wheels and where it is made, verification of BSMI code R75261, the Bureau of Standards, Metrology and Inspection's original text on suitcase inspection, and durability comparison tests. This page covers only how to choose and is not travel or legal advice.
+What we found: the baggage rules on the official websites of China Airlines (read November 14, 2026), EVA Air, Tigerair Taiwan and VietJet (read November 29, 2026), plus EVA Air's oversize fees (read December 22, 2026); the seller's listing on the recommended suitcase's product page and description images (November 29, 2026). What we did not find: other airlines' rules on routes to Southeast Asia (including low-cost carriers), whether the recommended suitcase's sizes include wheels and where it is made, verification of BSMI code R75261, the Bureau of Standards, Metrology and Inspection's original text on suitcase inspection, and durability comparison tests. This page covers only how to choose and is not travel or legal advice.
 
 ---
 選品索引 ChoiceIndex — we help you compare before you buy. We are not a paid endorsement.

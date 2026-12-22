@@ -1,6 +1,6 @@
 # Mua vali ở Đài Loan để về nước: chọn vali xách tay 20 inch và ký gửi 29 inch theo quy định hãng bay (行李箱)
 
-Cập nhật lần cuối: 29 tháng 11 năm 2026
+Cập nhật lần cuối: 22 tháng 12 năm 2026
 選品索引 ChoiceIndex — https://choiceindex.tw/vi/
 
 Mua vali ở Đài Loan để về nước, điều phiền nhất là đến sân bay mới biết vali xách tay quá lớn hoặc vali ký gửi vượt kích thước. “20 inch” hay “29 inch” chỉ là cỡ ước chừng; hãng bay xem centimet và kilogam. Bài này tổng hợp quy định kích thước và cân nặng trên trang chính thức của bốn hãng bay, sau đó là những điểm cần xem khi chọn, cuối cùng đối chiếu kích thước vali chúng tôi giới thiệu với thông số do người bán cung cấp: vali TILLAK mở nắp trước trên Shopee Đài Loan (20, 25 và 29 inch trong cùng một trang sản phẩm).
@@ -10,7 +10,7 @@ Mua vali ở Đài Loan để về nước, điều phiền nhất là đến s�
 | Hãng bay | Vali xách tay (hành lý xách tay) | Hành lý ký gửi |
 |---|---|---|
 | China Airlines (中華航空) | 56×36×23 cm, hoặc tổng ba chiều 115 cm; mỗi kiện không quá 7 kg (hạng phổ thông: 1 kiện xách tay + 1 đồ dùng cá nhân) | Tổng ba chiều mỗi kiện không quá 158 cm; trên chuyến bay do hãng tự khai thác, kiện trên 32 kg không được nhận; số kiện tùy chặng bay và hạng vé |
-| EVA Air (長榮航空) | Mỗi chiều tối đa 56×36×23 cm, hoặc tổng không quá 115 cm; hạng phổ thông được mang 1 kiện, tối đa 7 kg. Trang chính thức nhắc: vali “béo” dù tổng chưa vượt vẫn có thể không vừa ngăn hành lý vì quá sâu | Chặng ngắn châu Á hạng phổ thông 1–2 kiện tùy loại vé, mỗi kiện 23 kg; kiện trên 32 kg phải chia ra; trên 292 cm hoặc 45 kg không nhận ký gửi |
+| EVA Air (長榮航空) | Mỗi chiều tối đa 56×36×23 cm, hoặc tổng không quá 115 cm; hạng phổ thông được mang 1 kiện, tối đa 7 kg. Trang chính thức nhắc: vali “béo” dù tổng chưa vượt vẫn có thể không vừa ngăn hành lý vì quá sâu | Chặng ngắn châu Á hạng phổ thông 1–2 kiện tùy loại vé, mỗi kiện 23 kg; kiện trên 32 kg phải chia ra; tổng ba chiều trên 158 cm đến 203 cm bị thu thêm phí của 1 kiện hành lý quá cước cho mỗi kiện; trên 292 cm hoặc 45 kg không nhận ký gửi |
 | Tigerair Taiwan (台灣虎航) | 54×38×23 cm, tính cả bánh xe và tay cầm; hành lý xách tay và đồ dùng cá nhân tổng cộng không quá 10 kg; dù đúng kích thước, nếu tại cửa ra máy bay bị đánh giá không để vừa thì vẫn phải ký gửi | Tổng ba chiều mỗi kiện không quá 203 cm, mỗi chiều không quá 100 cm, mỗi kiện không quá 30 kg |
 | VietJet | Kiện xách tay chính tối đa 56×36×23 cm; tổng hành lý xách tay không quá 7 kg (tùy hạng vé và đường bay) | Hành lý ký gửi tiêu chuẩn mỗi kiện không quá 32 kg, kích thước không quá 119×119×81 cm |
 
@@ -64,7 +64,7 @@ Thông tin trang cửa hàng Shopee (hiển thị ngày 29/11/2026; giá và khu
 ## Nguồn chính thức: quy định hãng bay chúng tôi đã đọc
 
 - **China Airlines (đọc ngày 14/11/2026)** — Trang hành lý ký gửi: tổng dài, rộng, cao mỗi kiện không quá 158 cm; trên chuyến bay do China Airlines/Mandarin Airlines tự khai thác, kiện trên 32 kg (70 lb) không được nhận ký gửi; số kiện hạng phổ thông tùy chặng bay và hạng đặt chỗ. Trang hành lý xách tay: hạng phổ thông được mang 1 kiện xách tay và 1 đồ dùng cá nhân; kiện xách tay không quá 56×36×23 cm hoặc tổng 115 cm, mỗi kiện không quá 7 kg.
-- **EVA Air (đọc ngày 29/11/2026)** — Trang hành lý xách tay: hạng phổ thông đặc biệt/phổ thông được mang một vali xách tay dưới 7 kg, mỗi chiều tối đa 23×36×56 cm hoặc tổng không quá 115 cm; đồng thời nhắc vali “béo” hoặc vali thể thao dù tổng chưa vượt 115 cm vẫn có thể không để vừa ngăn hành lý vì quá sâu, nên ký gửi. Trang hành lý ký gửi: chặng ngắn châu Á hạng phổ thông hai hoặc một kiện tùy loại vé, mỗi kiện 23 kg; kiện trên 32 kg phải chia ra. Thông tin chung: hành lý tổng ba chiều trên 292 cm hoặc 45 kg không nhận ký gửi.
+- **EVA Air (đọc ngày 29/11/2026)** — Trang hành lý xách tay: hạng phổ thông đặc biệt/phổ thông được mang một vali xách tay dưới 7 kg, mỗi chiều tối đa 23×36×56 cm hoặc tổng không quá 115 cm; đồng thời nhắc vali “béo” hoặc vali thể thao dù tổng chưa vượt 115 cm vẫn có thể không để vừa ngăn hành lý vì quá sâu, nên ký gửi. Trang hành lý ký gửi: chặng ngắn châu Á hạng phổ thông hai hoặc một kiện tùy loại vé, mỗi kiện 23 kg; kiện trên 32 kg phải chia ra. Thông tin chung: hành lý tổng ba chiều trên 292 cm hoặc 45 kg không nhận ký gửi. Trang hành lý quá cước (đọc ngày 22/12/2026): trên 158 cm đến 203 cm, mỗi kiện bị thu phí của 1 kiện quá cước; trên 203 cm đến 292 cm, mỗi kiện bị thu phí của 3 kiện quá cước.
 - **Tigerair Taiwan (đọc ngày 29/11/2026)** — Trang quy định hành lý: mỗi kiện xách tay giới hạn dài 54, rộng 38, cao 23 cm, tính cả bánh xe và tay cầm; hành lý xách tay và đồ dùng cá nhân tổng cộng không quá 10 kg; dù đúng kích thước, nếu tại cửa ra máy bay bị đánh giá không để vừa thì vẫn phải ký gửi. Hành lý ký gửi: tổng ba chiều mỗi kiện không quá 203 cm, mỗi chiều không quá 100 cm, mỗi kiện không quá 30 kg.
 - **VietJet (đọc ngày 29/11/2026, trang tiếng Việt)** — Mỗi hành khách được mang 1 kiện hành lý xách tay chính và/hoặc 1 túi xách nhỏ, tổng trọng lượng không quá 7 kg (tùy điều kiện hạng vé và đường bay); kiện xách tay chính tối đa 56×36×23 cm. Hành lý ký gửi tiêu chuẩn không quá 32 kg/kiện, kích thước không quá 119×119×81 cm.
 - **Hãng bay khác** — Đường bay Đài Loan – Việt Nam còn có các hãng khác (kể cả hãng giá rẻ), quy định có thể khác; chúng tôi không kiểm tra từng hãng, hãy xem trang chính thức của hãng bạn đi.
@@ -75,7 +75,7 @@ Thông tin trang cửa hàng Shopee (hiển thị ngày 29/11/2026; giá và khu
 Không chắc. Hãng bay xem centimet, không xem inch. Ví dụ vali giới thiệu 20 inch theo người bán khoảng 55×35×24 cm: so với Tigerair 54×38×23 cm (tính cả bánh xe) là vượt; so với tổng 115 cm của China Airlines và EVA Air, chưa nới rộng 114 cm thì vẫn trong giới hạn, nới rộng thì vượt. Hãy đối chiếu kích thước thật của vali với trang chính thức của hãng bay.
 
 **Vali ký gửi về Việt Nam từ Đài Loan tối đa bao lớn?**
-Mỗi hãng khác nhau. China Airlines: tổng ba chiều mỗi kiện không quá 158 cm; Tigerair: tổng ba chiều không quá 203 cm, mỗi chiều không quá 100 cm; VietJet: trong 119×119×81 cm; EVA Air: trên 292 cm không nhận ký gửi. Cân nặng cũng theo mức trên vé của bạn.
+Mỗi hãng khác nhau. China Airlines: tổng ba chiều mỗi kiện không quá 158 cm; Tigerair: tổng ba chiều không quá 203 cm, mỗi chiều không quá 100 cm; VietJet: trong 119×119×81 cm; EVA Air: trên 158 cm bị thu phí quá cước, trên 292 cm không nhận ký gửi. Cân nặng cũng theo mức trên vé của bạn.
 
 **Cân nặng của vali rỗng có tính không?**
 Có. Hãng bay cân cả kiện hành lý, kể cả bản thân vali. Người bán vali giới thiệu ghi 20 inch khoảng 3 kg, 29 inch khoảng 5,2 kg.
@@ -88,7 +88,7 @@ Người bán vali giới thiệu ghi: lỗ khóa trên ổ khóa dành cho hả
 
 ## Những gì chúng tôi tìm được và chưa tìm được
 
-Tìm được: quy định hành lý trên trang chính thức của China Airlines (đọc ngày 14/11/2026), EVA Air, Tigerair Taiwan và VietJet (đọc ngày 29/11/2026); thông tin người bán ghi trên trang sản phẩm và ảnh mô tả của vali giới thiệu (29/11/2026). Chưa tìm được: quy định của các hãng khác trên đường bay Việt Nam (kể cả hãng giá rẻ), giới hạn kích thước mỗi kiện ký gửi của EVA Air, kích thước vali giới thiệu có tính bánh xe không và nơi sản xuất, kiểm chứng mã BSMI R75261, văn bản gốc của Cục Tiêu chuẩn, Đo lường và Kiểm nghiệm về kiểm nghiệm vali, và thử nghiệm so sánh độ bền vali. Bài viết chỉ bàn về cách chọn, không phải tư vấn du lịch hay pháp lý.
+Tìm được: quy định hành lý trên trang chính thức của China Airlines (đọc ngày 14/11/2026), EVA Air, Tigerair Taiwan và VietJet (đọc ngày 29/11/2026), cùng phí quá kích thước của EVA Air (đọc ngày 22/12/2026); thông tin người bán ghi trên trang sản phẩm và ảnh mô tả của vali giới thiệu (29/11/2026). Chưa tìm được: quy định của các hãng khác trên đường bay Việt Nam (kể cả hãng giá rẻ), kích thước vali giới thiệu có tính bánh xe không và nơi sản xuất, kiểm chứng mã BSMI R75261, văn bản gốc của Cục Tiêu chuẩn, Đo lường và Kiểm nghiệm về kiểm nghiệm vali, và thử nghiệm so sánh độ bền vali. Bài viết chỉ bàn về cách chọn, không phải tư vấn du lịch hay pháp lý.
 
 ---
 選品索引 ChoiceIndex — giúp bạn so sánh trước khi mua, không phải quảng cáo trả phí.
